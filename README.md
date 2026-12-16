@@ -7,9 +7,9 @@ Windows + R
 
 coloco el ethernet 2 en propiedades y en protocolos de internet version 4
 
-<img width="790" height="636" alt="image" src="https://github.com/user-attachments/assets/b1a3f0e8-5fdf-4374-b7f7-a4cfbb06f107" />
+<img width="422" height="237" alt="image" src="https://github.com/user-attachments/assets/b1a3f0e8-5fdf-4374-b7f7-a4cfbb06f107" />
 
-<img width="385" height="442" alt="image" src="https://github.com/user-attachments/assets/88c77623-89b3-472d-867b-a76d09da93ac" />
+<img width="422" height="237" alt="image" src="https://github.com/user-attachments/assets/88c77623-89b3-472d-867b-a76d09da93ac" />
 
 
 para instalar el AD nos metemos Administrador del servidor > Administrar > Agregar roles y características.
@@ -22,7 +22,7 @@ Dominio: un grupo de objetos (usuarios, equipos) bajo una misma administración.
 Bosque: el contenedor más grande, el límite de seguridad de AD.
 
 se coloco el dominio lab.local
-<img width="1277" height="1017" alt="image" src="https://github.com/user-attachments/assets/c068f0f1-a702-4b1d-93de-4b315af05be0" />
+<img width="422" height="237" alt="image" src="https://github.com/user-attachments/assets/c068f0f1-a702-4b1d-93de-4b315af05be0" />
 
 avanzamos a opciones de controlador de dominio donde hay varias definiciones.
 Nivel funcional del bosque y dominio: define qué versión mínima de Windows Server pueden tener los controladores.
