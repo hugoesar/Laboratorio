@@ -12,5 +12,9 @@ coloco el ethernet 2 en propiedades y en protocolos de internet version 4
 <img width="385" height="442" alt="image" src="https://github.com/user-attachments/assets/88c77623-89b3-472d-867b-a76d09da93ac" />
 
 
+para instalar el AD nos metemos en la bandera con el simbolo amarillo y en "promover este servidor a controlador de dominio"
+
+<img width="1271" height="1026" alt="image" src="https://github.com/user-attachments/assets/4661a988-9d5a-4c49-bf4c-1d036be57a2d" />
+
 
 
