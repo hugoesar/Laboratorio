@@ -47,6 +47,9 @@ se le sigue dando siguiente donde en una nos da la opcion de ver el script en po
 
 se le da siguiente hasta instalar y ahi se reiniciara solo el servidor
 
+Al final de que se reinicie solo se confirma que el dominio existe con el usuario colocado en el inicio de sesion.
+<img width="1917" height="1032" alt="image" src="https://github.com/user-attachments/assets/7d251ca5-65e3-4bf6-a6dd-810a6baa4c94" />
+
 
 
 
